@@ -2,6 +2,8 @@
 <html>
 <head>
     <title><?= htmlspecialchars($title) ?></title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
 </head>
 <body>
     <h1><?= htmlspecialchars($title) ?></h1>

@@ -18,6 +18,9 @@ function route()
                 '/founders' => ['FounderController', 'index'],
     '/founders/create' => ['FounderController', 'createForm'],
     '/founders/edit' => ['FounderController', 'editForm'],
+      '/expenses' => ['ExpenseController', 'index'],
+    '/expenses/create' => ['ExpenseController', 'createForm'],
+    '/expenses/edit' => ['ExpenseController', 'editForm'],
 
         ],
         'POST' => [
@@ -25,6 +28,9 @@ function route()
             '/logout' => ['AuthController', 'logout'],
                 '/founders/create' => ['FounderController', 'create'],
     '/founders/edit' => ['FounderController', 'edit'],
+        '/expenses/create' => ['ExpenseController', 'create'],
+    '/expenses/edit' => ['ExpenseController', 'edit'],
+    '/expenses/delete' => ['ExpenseController', 'delete'],
 
         ]
     ];

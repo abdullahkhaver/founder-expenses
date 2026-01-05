@@ -1,5 +1,6 @@
 <?php
 require_once 'BaseController.php';
+require_once __DIR__ . '/../Controllers/ExpenseController.php';
 
 class DashboardController extends BaseController
 {
@@ -7,9 +8,8 @@ class DashboardController extends BaseController
     {
         requireAuth();
 
-        $this->view('dashboard/index', [
-            'name' => $_SESSION['user_name'],
-            'role' => $_SESSION['user_role']
-        ]);
+        $balances = ExpenseController::getBalances();
+
+        $this->view('dashboard/index', ['balances' => $balances]);
     }
 }
