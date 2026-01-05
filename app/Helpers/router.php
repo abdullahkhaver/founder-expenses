@@ -15,10 +15,17 @@ function route()
             '/' => ['HomeController', 'index'],
             '/dashboard' => ['DashboardController', 'index'],
             '/login' => ['AuthController', 'loginForm'],
+                '/founders' => ['FounderController', 'index'],
+    '/founders/create' => ['FounderController', 'createForm'],
+    '/founders/edit' => ['FounderController', 'editForm'],
+
         ],
         'POST' => [
             '/login' => ['AuthController', 'login'],
             '/logout' => ['AuthController', 'logout'],
+                '/founders/create' => ['FounderController', 'create'],
+    '/founders/edit' => ['FounderController', 'edit'],
+
         ]
     ];
 
