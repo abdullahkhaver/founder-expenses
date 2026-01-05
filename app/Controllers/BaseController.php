@@ -4,8 +4,16 @@ class BaseController
 {
     protected function view($view, $data = [])
     {
+        // Extract variables
         extract($data);
+
+        // Capture the view content
+        ob_start();
         require __DIR__ . '/../Views/' . $view . '.php';
+        $content = ob_get_clean();
+
+        // Render the layout
+        require __DIR__ . '/../Views/layout.php';
     }
 
     protected function redirect($path)
